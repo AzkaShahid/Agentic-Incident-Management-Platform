@@ -77,7 +77,7 @@ python -m scripts.evaluate_agent --live
 
 ## 📸 Application Preview
 
-![Operations Dashboard](docs/screenshots/dashboard.png)
+![Operations Dashboard](dashboard.png)
 
 ![AI Investigation](docs/screenshots/investigation.png)
 
