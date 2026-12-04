@@ -79,9 +79,17 @@ python -m scripts.evaluate_agent --live
 
 ![Operations Dashboard](dashboard.png)
 
-![AI Investigation](docs/screenshots/investigation.png)
+![AI Investigation](issue_q.png)
 
-![Recovery Verification](docs/screenshots/recovery.png)
+![Recovery Verification](investigate.png)
+
+![Recovery Verification](report.png)
+
+![Recovery Verification](human_review.png)
+
+![Recovery Verification](recovery.png)
+
+
 
 ## 🔒 Safety & Limitations
 
