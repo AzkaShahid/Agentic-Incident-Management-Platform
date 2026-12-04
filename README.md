@@ -37,7 +37,7 @@ Incident Detection → AI Investigation → MCP Tool Execution → Runbook Retri
 
 ![Operations Dashboard](dashboard.png)
 
-![AI Investigation](issue_q.png)
+![AI Investigation](issues_q.png)
 
 ![AI Investigation](investigate.png)
 
