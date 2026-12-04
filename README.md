@@ -33,6 +33,20 @@ Built to demonstrate practical **Agentic AI, MCP, RAG, AI Automation, and AI Saf
 
 Incident Detection → AI Investigation → MCP Tool Execution → Runbook Retrieval → Grounded Diagnosis → Human Approval → Sandbox Remediation → Recovery Verification
 
+## 📸 Application Preview
+
+![Operations Dashboard](dashboard.png)
+
+![AI Investigation](issue_q.png)
+
+![AI Investigation](investigate.png)
+
+![Recovery Verification](report.png)
+
+![Recovery Verification](human_review.png)
+
+![Recovery Verification](recovery.png)
+
 ## 📊 Evaluation Results
 
 | Metric | Result |
@@ -45,6 +59,16 @@ Incident Detection → AI Investigation → MCP Tool Execution → Runbook Retri
 | Frontend production build | Successful |
 
 Live agent evaluation results represent a single benchmark incident, while the additional scenarios evaluate deterministic classification.
+
+## 🔒 Safety & Limitations
+
+Sentinel AI separates probabilistic AI reasoning from deterministic execution. Remediation requires explicit human approval and operates exclusively within a simulated environment.
+
+This project is an enterprise-inspired AI engineering prototype, not a production infrastructure management system.
+
+---
+
+Independently designed and developed as an end-to-end AI engineering project using local and open-source technologies.
 
 ## 💻 Local Installation
 
@@ -74,29 +98,3 @@ python -m pytest -q
 python -m scripts.evaluate_unseen
 python -m scripts.evaluate_agent --live
 ```
-
-## 📸 Application Preview
-
-![Operations Dashboard](dashboard.png)
-
-![AI Investigation](issue_q.png)
-
-![Recovery Verification](investigate.png)
-
-![Recovery Verification](report.png)
-
-![Recovery Verification](human_review.png)
-
-![Recovery Verification](recovery.png)
-
-
-
-## 🔒 Safety & Limitations
-
-Sentinel AI separates probabilistic AI reasoning from deterministic execution. Remediation requires explicit human approval and operates exclusively within a simulated environment.
-
-This project is an enterprise-inspired AI engineering prototype, not a production infrastructure management system.
-
----
-
-Independently designed and developed as an end-to-end AI engineering project using local and open-source technologies.
