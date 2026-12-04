@@ -1,0 +1,110 @@
+[
+  {
+    "runbook_id": "RB-001",
+    "title": "Database connection pool exhaustion",
+    "service": "payment-service",
+    "symptoms": [
+      "DB_POOL_EXHAUSTED",
+      "Payment processing failures",
+      "Database connection timeouts"
+    ],
+    "possible_causes": [
+      "Connection leaks",
+      "Long-running database queries",
+      "Insufficient connection pool capacity"
+    ],
+    "remediation_steps": [
+      "Inspect active database connections",
+      "Identify long-running transactions",
+      "Request approval to restart affected service",
+      "Verify database connectivity and payment recovery"
+    ],
+    "requires_approval": true
+  },
+  {
+    "runbook_id": "RB-002",
+    "title": "Authentication token validation failure",
+    "service": "auth-service",
+    "symptoms": [
+      "TOKEN_INVALID",
+      "JWT validation failure",
+      "Unauthorized responses"
+    ],
+    "possible_causes": [
+      "Expired signing keys",
+      "Incorrect token configuration",
+      "Clock synchronization problems"
+    ],
+    "remediation_steps": [
+      "Inspect authentication configuration",
+      "Verify token expiration and signing keys",
+      "Request approval to refresh authentication configuration",
+      "Verify successful login requests"
+    ],
+    "requires_approval": true
+  },
+  {
+    "runbook_id": "RB-003",
+    "title": "Container memory exhaustion",
+    "service": "inventory-service",
+    "symptoms": [
+      "OUT_OF_MEMORY",
+      "Container memory limit exceeded",
+      "Service unavailable"
+    ],
+    "possible_causes": [
+      "Application memory leak",
+      "Unexpected traffic increase",
+      "Insufficient container memory"
+    ],
+    "remediation_steps": [
+      "Inspect container memory utilization",
+      "Identify abnormal memory growth",
+      "Request approval to restart affected container",
+      "Verify service health and memory usage"
+    ],
+    "requires_approval": true
+  },
+  {
+    "runbook_id": "RB-004",
+    "title": "External API timeout",
+    "service": "shipping-service",
+    "symptoms": [
+      "UPSTREAM_TIMEOUT",
+      "External API latency",
+      "Shipment request failures"
+    ],
+    "possible_causes": [
+      "Third-party provider outage",
+      "Network connectivity issue",
+      "Upstream service overload"
+    ],
+    "remediation_steps": [
+      "Check upstream provider availability",
+      "Inspect network connectivity",
+      "Request approval to activate fallback integration",
+      "Verify shipment request success"
+    ],
+    "requires_approval": true
+  },
+  {
+    "runbook_id": "RB-005",
+    "title": "Healthy service and false alarm verification",
+    "service": "notification-service",
+    "symptoms": [
+      "Successful requests",
+      "No errors detected",
+      "Unconfirmed monitoring alert"
+    ],
+    "possible_causes": [
+      "Temporary monitoring anomaly",
+      "Incorrect alert threshold"
+    ],
+    "remediation_steps": [
+      "Review recent application logs",
+      "Verify service health",
+      "Close alert if no failure is detected"
+    ],
+    "requires_approval": false
+  }
+]

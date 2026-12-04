@@ -1,0 +1,70 @@
+{
+  "total_scenarios": 7,
+  "passed": 7,
+  "accuracy_percent": 100.0,
+  "results": [
+    {
+      "scenario": "Missing telemetry",
+      "expected_category": "INSUFFICIENT_EVIDENCE",
+      "actual_category": "INSUFFICIENT_EVIDENCE",
+      "expected_severity": "P3",
+      "actual_severity": "P3",
+      "error_rate": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "Healthy service",
+      "expected_category": "NO_FAILURE_DETECTED",
+      "actual_category": "NO_FAILURE_DETECTED",
+      "expected_severity": "P4",
+      "actual_severity": "P4",
+      "error_rate": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "Warning-only degradation",
+      "expected_category": "SERVICE_WARNING",
+      "actual_category": "SERVICE_WARNING",
+      "expected_severity": "P3",
+      "actual_severity": "P3",
+      "error_rate": 0.0,
+      "passed": true
+    },
+    {
+      "scenario": "Unknown infrastructure failure",
+      "expected_category": "UNKNOWN_FAILURE",
+      "actual_category": "UNKNOWN_FAILURE",
+      "expected_severity": "P2",
+      "actual_severity": "P2",
+      "error_rate": 40.0,
+      "passed": true
+    },
+    {
+      "scenario": "Low-volume critical failure",
+      "expected_category": "DATABASE_FAILURE",
+      "actual_category": "DATABASE_FAILURE",
+      "expected_severity": "P1",
+      "actual_severity": "P1",
+      "error_rate": 3.33,
+      "passed": true
+    },
+    {
+      "scenario": "Intermittent authentication errors",
+      "expected_category": "AUTHENTICATION_FAILURE",
+      "actual_category": "AUTHENTICATION_FAILURE",
+      "expected_severity": "P3",
+      "actual_severity": "P3",
+      "error_rate": 10.0,
+      "passed": true
+    },
+    {
+      "scenario": "Severe upstream degradation",
+      "expected_category": "DEPENDENCY_FAILURE",
+      "actual_category": "DEPENDENCY_FAILURE",
+      "expected_severity": "P1",
+      "actual_severity": "P1",
+      "error_rate": 66.67,
+      "passed": true
+    }
+  ]
+}

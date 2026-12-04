@@ -1,0 +1,212 @@
+[
+  {
+    "timestamp": "2026-12-04T11:04:01.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:04:11.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:04:21.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:04:31.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:04:41.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:04:51.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:01.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:11.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:21.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:31.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:41.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:05:51.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:01.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:11.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:21.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:31.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:41.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:06:51.333186+00:00",
+    "service": "auth-service",
+    "level": "INFO",
+    "message": "Request processed successfully",
+    "error_code": null
+  },
+  {
+    "timestamp": "2026-12-04T11:07:01.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:07:11.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:07:21.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:07:31.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:07:41.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:07:51.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:01.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:11.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:21.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:31.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:41.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  },
+  {
+    "timestamp": "2026-12-04T11:08:51.333186+00:00",
+    "service": "auth-service",
+    "level": "ERROR",
+    "message": "JWT token validation failed",
+    "error_code": "TOKEN_INVALID"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-002",
+  "title": "Authentication failures",
+  "description": "Users receive unauthorized responses.",
+  "affected_services": [
+    "auth-service"
+  ],
+  "reported_at": "2026-12-04T11:09:01.333186+00:00"
+}

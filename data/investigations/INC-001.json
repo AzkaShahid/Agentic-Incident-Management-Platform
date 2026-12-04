@@ -1,0 +1,145 @@
+{
+  "incident": {
+    "incident_id": "INC-001",
+    "title": "Payment processing outage",
+    "description": "Customers cannot complete payments.",
+    "affected_services": [
+      "payment-service"
+    ],
+    "reported_at": "2026-12-03T13:23:13.885815Z"
+  },
+  "log_analysis": {
+    "total_logs": 30,
+    "error_count": 18,
+    "warning_count": 0,
+    "critical_count": 18,
+    "error_rate": 60.0,
+    "affected_services": [
+      "payment-service"
+    ],
+    "frequent_errors": {
+      "DB_POOL_EXHAUSTED": 18
+    },
+    "evidence": [
+      {
+        "timestamp": "2026-12-03T13:23:03.885815Z",
+        "service": "payment-service",
+        "level": "CRITICAL",
+        "message": "Database connection pool exhausted",
+        "error_code": "DB_POOL_EXHAUSTED"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:53.885815Z",
+        "service": "payment-service",
+        "level": "CRITICAL",
+        "message": "Database connection pool exhausted",
+        "error_code": "DB_POOL_EXHAUSTED"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:43.885815Z",
+        "service": "payment-service",
+        "level": "CRITICAL",
+        "message": "Database connection pool exhausted",
+        "error_code": "DB_POOL_EXHAUSTED"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:33.885815Z",
+        "service": "payment-service",
+        "level": "CRITICAL",
+        "message": "Database connection pool exhausted",
+        "error_code": "DB_POOL_EXHAUSTED"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:23.885815Z",
+        "service": "payment-service",
+        "level": "CRITICAL",
+        "message": "Database connection pool exhausted",
+        "error_code": "DB_POOL_EXHAUSTED"
+      }
+    ]
+  },
+  "classification": {
+    "category": "DATABASE_FAILURE",
+    "severity": "P1",
+    "confidence": 0.9,
+    "reason": "Dominant error: DB_POOL_EXHAUSTED. Error rate: 60.0%. Critical events: 18."
+  },
+  "retrieved_runbooks": [
+    {
+      "runbook": {
+        "runbook_id": "RB-001",
+        "title": "Database connection pool exhaustion",
+        "service": "payment-service",
+        "symptoms": [
+          "DB_POOL_EXHAUSTED",
+          "Payment processing failures",
+          "Database connection timeouts"
+        ],
+        "possible_causes": [
+          "Connection leaks",
+          "Long-running database queries",
+          "Insufficient connection pool capacity"
+        ],
+        "remediation_steps": [
+          "Inspect active database connections",
+          "Identify long-running transactions",
+          "Request approval to restart affected service",
+          "Verify database connectivity and payment recovery"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.8201
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-004",
+        "title": "External API timeout",
+        "service": "shipping-service",
+        "symptoms": [
+          "UPSTREAM_TIMEOUT",
+          "External API latency",
+          "Shipment request failures"
+        ],
+        "possible_causes": [
+          "Third-party provider outage",
+          "Network connectivity issue",
+          "Upstream service overload"
+        ],
+        "remediation_steps": [
+          "Check upstream provider availability",
+          "Inspect network connectivity",
+          "Request approval to activate fallback integration",
+          "Verify shipment request success"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.3637
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-003",
+        "title": "Container memory exhaustion",
+        "service": "inventory-service",
+        "symptoms": [
+          "OUT_OF_MEMORY",
+          "Container memory limit exceeded",
+          "Service unavailable"
+        ],
+        "possible_causes": [
+          "Application memory leak",
+          "Unexpected traffic increase",
+          "Insufficient container memory"
+        ],
+        "remediation_steps": [
+          "Inspect container memory utilization",
+          "Identify abnormal memory growth",
+          "Request approval to restart affected container",
+          "Verify service health and memory usage"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.3587
+    }
+  ],
+  "status": "INVESTIGATION_READY"
+}

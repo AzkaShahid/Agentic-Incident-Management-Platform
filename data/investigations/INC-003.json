@@ -1,0 +1,145 @@
+{
+  "incident": {
+    "incident_id": "INC-003",
+    "title": "Inventory service unavailable",
+    "description": "Inventory requests are failing.",
+    "affected_services": [
+      "inventory-service"
+    ],
+    "reported_at": "2026-12-03T13:23:13.885815Z"
+  },
+  "log_analysis": {
+    "total_logs": 30,
+    "error_count": 15,
+    "warning_count": 0,
+    "critical_count": 15,
+    "error_rate": 50.0,
+    "affected_services": [
+      "inventory-service"
+    ],
+    "frequent_errors": {
+      "OUT_OF_MEMORY": 15
+    },
+    "evidence": [
+      {
+        "timestamp": "2026-12-03T13:23:03.885815Z",
+        "service": "inventory-service",
+        "level": "CRITICAL",
+        "message": "Container memory limit exceeded",
+        "error_code": "OUT_OF_MEMORY"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:53.885815Z",
+        "service": "inventory-service",
+        "level": "CRITICAL",
+        "message": "Container memory limit exceeded",
+        "error_code": "OUT_OF_MEMORY"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:43.885815Z",
+        "service": "inventory-service",
+        "level": "CRITICAL",
+        "message": "Container memory limit exceeded",
+        "error_code": "OUT_OF_MEMORY"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:33.885815Z",
+        "service": "inventory-service",
+        "level": "CRITICAL",
+        "message": "Container memory limit exceeded",
+        "error_code": "OUT_OF_MEMORY"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:23.885815Z",
+        "service": "inventory-service",
+        "level": "CRITICAL",
+        "message": "Container memory limit exceeded",
+        "error_code": "OUT_OF_MEMORY"
+      }
+    ]
+  },
+  "classification": {
+    "category": "RESOURCE_EXHAUSTION",
+    "severity": "P1",
+    "confidence": 0.9,
+    "reason": "Dominant error: OUT_OF_MEMORY. Error rate: 50.0%. Critical events: 15."
+  },
+  "retrieved_runbooks": [
+    {
+      "runbook": {
+        "runbook_id": "RB-003",
+        "title": "Container memory exhaustion",
+        "service": "inventory-service",
+        "symptoms": [
+          "OUT_OF_MEMORY",
+          "Container memory limit exceeded",
+          "Service unavailable"
+        ],
+        "possible_causes": [
+          "Application memory leak",
+          "Unexpected traffic increase",
+          "Insufficient container memory"
+        ],
+        "remediation_steps": [
+          "Inspect container memory utilization",
+          "Identify abnormal memory growth",
+          "Request approval to restart affected container",
+          "Verify service health and memory usage"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.7087
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-001",
+        "title": "Database connection pool exhaustion",
+        "service": "payment-service",
+        "symptoms": [
+          "DB_POOL_EXHAUSTED",
+          "Payment processing failures",
+          "Database connection timeouts"
+        ],
+        "possible_causes": [
+          "Connection leaks",
+          "Long-running database queries",
+          "Insufficient connection pool capacity"
+        ],
+        "remediation_steps": [
+          "Inspect active database connections",
+          "Identify long-running transactions",
+          "Request approval to restart affected service",
+          "Verify database connectivity and payment recovery"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.3946
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-004",
+        "title": "External API timeout",
+        "service": "shipping-service",
+        "symptoms": [
+          "UPSTREAM_TIMEOUT",
+          "External API latency",
+          "Shipment request failures"
+        ],
+        "possible_causes": [
+          "Third-party provider outage",
+          "Network connectivity issue",
+          "Upstream service overload"
+        ],
+        "remediation_steps": [
+          "Check upstream provider availability",
+          "Inspect network connectivity",
+          "Request approval to activate fallback integration",
+          "Verify shipment request success"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.364
+    }
+  ],
+  "status": "INVESTIGATION_READY"
+}

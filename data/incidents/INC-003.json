@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-003",
+  "title": "Inventory service unavailable",
+  "description": "Inventory requests are failing.",
+  "affected_services": [
+    "inventory-service"
+  ],
+  "reported_at": "2026-12-04T11:09:01.333186+00:00"
+}

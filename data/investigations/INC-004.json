@@ -1,0 +1,145 @@
+{
+  "incident": {
+    "incident_id": "INC-004",
+    "title": "Shipping integration degradation",
+    "description": "Shipment requests are timing out.",
+    "affected_services": [
+      "shipping-service"
+    ],
+    "reported_at": "2026-12-03T13:23:13.885815Z"
+  },
+  "log_analysis": {
+    "total_logs": 30,
+    "error_count": 10,
+    "warning_count": 0,
+    "critical_count": 0,
+    "error_rate": 33.33,
+    "affected_services": [
+      "shipping-service"
+    ],
+    "frequent_errors": {
+      "UPSTREAM_TIMEOUT": 10
+    },
+    "evidence": [
+      {
+        "timestamp": "2026-12-03T13:23:03.885815Z",
+        "service": "shipping-service",
+        "level": "ERROR",
+        "message": "External shipping API request timed out",
+        "error_code": "UPSTREAM_TIMEOUT"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:53.885815Z",
+        "service": "shipping-service",
+        "level": "ERROR",
+        "message": "External shipping API request timed out",
+        "error_code": "UPSTREAM_TIMEOUT"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:43.885815Z",
+        "service": "shipping-service",
+        "level": "ERROR",
+        "message": "External shipping API request timed out",
+        "error_code": "UPSTREAM_TIMEOUT"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:33.885815Z",
+        "service": "shipping-service",
+        "level": "ERROR",
+        "message": "External shipping API request timed out",
+        "error_code": "UPSTREAM_TIMEOUT"
+      },
+      {
+        "timestamp": "2026-12-03T13:22:23.885815Z",
+        "service": "shipping-service",
+        "level": "ERROR",
+        "message": "External shipping API request timed out",
+        "error_code": "UPSTREAM_TIMEOUT"
+      }
+    ]
+  },
+  "classification": {
+    "category": "DEPENDENCY_FAILURE",
+    "severity": "P2",
+    "confidence": 0.9,
+    "reason": "Dominant error: UPSTREAM_TIMEOUT. Error rate: 33.33%. Critical events: 0."
+  },
+  "retrieved_runbooks": [
+    {
+      "runbook": {
+        "runbook_id": "RB-004",
+        "title": "External API timeout",
+        "service": "shipping-service",
+        "symptoms": [
+          "UPSTREAM_TIMEOUT",
+          "External API latency",
+          "Shipment request failures"
+        ],
+        "possible_causes": [
+          "Third-party provider outage",
+          "Network connectivity issue",
+          "Upstream service overload"
+        ],
+        "remediation_steps": [
+          "Check upstream provider availability",
+          "Inspect network connectivity",
+          "Request approval to activate fallback integration",
+          "Verify shipment request success"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.8283
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-002",
+        "title": "Authentication token validation failure",
+        "service": "auth-service",
+        "symptoms": [
+          "TOKEN_INVALID",
+          "JWT validation failure",
+          "Unauthorized responses"
+        ],
+        "possible_causes": [
+          "Expired signing keys",
+          "Incorrect token configuration",
+          "Clock synchronization problems"
+        ],
+        "remediation_steps": [
+          "Inspect authentication configuration",
+          "Verify token expiration and signing keys",
+          "Request approval to refresh authentication configuration",
+          "Verify successful login requests"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.3627
+    },
+    {
+      "runbook": {
+        "runbook_id": "RB-001",
+        "title": "Database connection pool exhaustion",
+        "service": "payment-service",
+        "symptoms": [
+          "DB_POOL_EXHAUSTED",
+          "Payment processing failures",
+          "Database connection timeouts"
+        ],
+        "possible_causes": [
+          "Connection leaks",
+          "Long-running database queries",
+          "Insufficient connection pool capacity"
+        ],
+        "remediation_steps": [
+          "Inspect active database connections",
+          "Identify long-running transactions",
+          "Request approval to restart affected service",
+          "Verify database connectivity and payment recovery"
+        ],
+        "requires_approval": true
+      },
+      "relevance_score": 0.3413
+    }
+  ],
+  "status": "INVESTIGATION_READY"
+}

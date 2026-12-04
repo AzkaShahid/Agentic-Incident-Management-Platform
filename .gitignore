@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.pyc
+data/vector_store/
+node_modules/
+dist/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/agent_reports/

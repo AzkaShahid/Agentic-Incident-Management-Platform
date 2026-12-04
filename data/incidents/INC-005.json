@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-005",
+  "title": "Possible notification outage",
+  "description": "Monitoring alert requires investigation.",
+  "affected_services": [
+    "notification-service"
+  ],
+  "reported_at": "2026-12-04T11:09:01.333186+00:00"
+}

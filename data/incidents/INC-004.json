@@ -1,0 +1,9 @@
+{
+  "incident_id": "INC-004",
+  "title": "Shipping integration degradation",
+  "description": "Shipment requests are timing out.",
+  "affected_services": [
+    "shipping-service"
+  ],
+  "reported_at": "2026-12-04T11:09:01.333186+00:00"
+}

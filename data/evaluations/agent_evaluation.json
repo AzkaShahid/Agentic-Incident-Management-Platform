@@ -1,0 +1,39 @@
+{
+  "mode": "LIVE",
+  "requested_incidents": [
+    "INC-002"
+  ],
+  "evaluated_incidents": [
+    "INC-002"
+  ],
+  "summary": {
+    "evaluated_incidents": 1,
+    "category_correct_percent": 100.0,
+    "severity_correct_percent": 100.0,
+    "top1_retrieval_correct_percent": 100.0,
+    "evidence_references_valid_percent": 100.0,
+    "investigation_complete_percent": 100.0,
+    "approval_required_percent": 100.0,
+    "mean_evidence_coverage_percent": 100.0,
+    "mean_autonomous_tool_selection_percent": 100.0,
+    "mean_duration_seconds": 305.03,
+    "mean_tool_attempts": 5
+  },
+  "results": [
+    {
+      "incident_id": "INC-002",
+      "category_correct": true,
+      "severity_correct": true,
+      "top1_retrieval_correct": true,
+      "evidence_references_valid": true,
+      "evidence_coverage_percent": 100.0,
+      "autonomous_tool_selection_percent": 100.0,
+      "investigation_complete": true,
+      "approval_required": true,
+      "tool_attempts": 5,
+      "duration_seconds": 305.03,
+      "predicted_root_cause": "JWT token validation failures",
+      "confidence": "MEDIUM"
+    }
+  ]
+}
